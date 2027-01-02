@@ -1,5 +1,5 @@
 ﻿
-namespace SOLID.Examples.LiskovSubstitutionPrinciple.Correct.Strategy
+namespace SOLID.Examples.OpenClosedPrinciple.Correct.Strategy
 {
     // Strategy
     public interface ICalorieStrategy

@@ -4,7 +4,7 @@ class Program
     static void Main()
     {
         Console.WriteLine("Choose a SOLID principle (S, O, L, I, D):");
-        string choice = (Console.ReadLine() ?? "").Trim().ToUpper();
+        string choice = (Console.ReadLine() ?? "").Trim().ToUpperInvariant();
 
         switch (choice)
         {

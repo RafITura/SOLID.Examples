@@ -15,4 +15,10 @@ namespace SOLID.Examples.OpenClosedPrinciple.Correct
     {
         public override double CaloriesBurned(double hours) => 500 * hours;
     }
+
+    // Extension: new class, without changes to existing code
+    public class Cyclist : Athlete
+    {
+        public override double CaloriesBurned(double hours) => 450 * hours;
+    }
 }
